@@ -1,0 +1,24 @@
+siteNamePostfix = "/"
+mainSections = ["post"]
+rssFullContent = true
+Logo = "https://avatars.githubusercontent.com/u/5889006?s=100"
+description = "Minimal in form, vibrant in heart"
+
+[Default]
+[Default.Hero]
+Blurry = true
+Vibrant = true
+
+[footer]
+since = 2026
+
+[opengraph.twitter]
+site = "YOUR_TWITTER_USERNAME"
+card = "summary_large_image"
+
+[comments]
+enabled = false  # This will be the default value. Can be overriden on a per-page basis by `comments` field in front matter
+provider = "disqus"
+# In case of Disqus, you need to set the shortname in config.toml, with [services.disqus.shortname]
+# See https://gohugo.io/services/disqus/
+# Available providers: https://github.com/CaiJimmy/hugo-theme-prism/tree/main/layouts/_partials/comments
