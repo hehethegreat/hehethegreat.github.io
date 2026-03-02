@@ -1,8 +1,8 @@
 siteNamePostfix = "/"
 mainSections = ["post"]
 rssFullContent = true
-Logo = "https://avatars.githubusercontent.com/u/5889006?s=100"
-description = "Minimal in form, vibrant in heart"
+Logo = "avatar.png"
+description = ""
 
 [Default]
 [Default.Hero]

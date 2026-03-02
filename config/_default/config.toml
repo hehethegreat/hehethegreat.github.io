@@ -1,13 +1,13 @@
-baseurl = "https://prism.cai.im"
-title = "Hugo Theme Prism"
+baseurl = "https://hehethegreat.github.io"
+title = "信息"
 copyright = "CC BY-NC-SA 4.0"
 
 [build]
 noJSConfigInAssets = false
 
 [author]
-name = "Example User"
-email = "example@example.com"
+name = "987"
+email = ""
 
 [taxonomies]
 category = "categories"
@@ -25,4 +25,4 @@ dir = ':cacheDir/images'
 
 [services]
 [services.disqus]
-shortname = 'hugo-theme-prism'
+shortname = ''
